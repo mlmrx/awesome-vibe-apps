@@ -5,12 +5,12 @@ An open directory and research corpus for apps built with AI coding tools, inclu
 ## Current snapshot
 
 <!-- SNAPSHOT:START -->
-As of 2026-10-23, this repository contains:
+As of 2026-12-03, this repository contains:
 
 - **18,892 unique public GitHub repository candidates** from the recorded query set.
 - **6,814 app or website candidates** based on repository metadata cues.
-- **30 human-reviewed examples** with first-party build evidence.
-- **29 curated project URLs returned HTTP 200; 1 returned HTTP 404** on the checked date. Product workflows were not tested.
+- **34 human-reviewed examples** with first-party build evidence.
+- **33 curated project URLs returned HTTP 200; 1 returned HTTP 404** on the checked date. Product workflows were not tested.
 - **1,610 unreviewed public web/X leads**.
 - **6,318 public DEV/Hacker News metadata records** behind those leads.
 - **11,511 GitHub candidates with two or more possible low-effort signals**, for review only.

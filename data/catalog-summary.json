@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-10-23T04:02:14Z",
+  "generated_at": "2026-12-03T11:16:51Z",
   "github_repository_candidates": 18892,
-  "first_party_reviewed_examples": 30,
+  "first_party_reviewed_examples": 34,
   "curated_project_url_http_statuses": {
-    "HTTP 200": 29,
+    "HTTP 200": 33,
     "HTTP 404": 1
   },
   "external_unreviewed_leads": 1610,
