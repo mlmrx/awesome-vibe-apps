@@ -2,7 +2,7 @@
 
 These records were discovered through public web APIs, indexed search, or contributor submissions. They are unreviewed leads: product identity, creator claims, availability, and quality have not been confirmed.
 
-**1,610 unreviewed leads.**
+**1,611 unreviewed leads.**
 
 | Project or source title | Discovery source | Project URL | Evidence link |
 |---|---|---|---|
@@ -322,6 +322,7 @@ These records were discovered through public web APIs, indexed search, or contri
 | How I Vibe-Coded a Fast Client-Side Keyword Density Analyzer for SEO Content | DEV Community | Not identified | [source](<https://dev.to/hoangvibecode/how-i-vibe-coded-a-fast-client-side-keyword-density-analyzer-for-seo-content-1gl9>) |
 | I Built an AI Music Video SaaS: How I Handled a 17-Minute AI-Generated Video | DEV Community | Not identified | [source](<https://dev.to/alejandro_gtre_1940b7e07d/i-built-an-ai-music-video-saas-how-i-handled-a-17-minute-ai-generated-video-kjp>) |
 | I shipped an 800-star Markdown editor without knowing Rust | DEV Community | Not identified | [source](<https://dev.to/olaproeis/i-shipped-an-800-star-markdown-editor-without-knowing-rust-28g6>) |
+| Klakk | VibeLabs | [https://tryklakk.com/en/download/](<https://tryklakk.com/en/download/>) | [source](<https://www.vibelabs.kr/lab/projects/255>) |
 | Knock Knock | Reddit r/vibecoding | [https://knock.everything-something.com/](<https://knock.everything-something.com/>) | [source](<https://www.reddit.com/r/vibecoding/comments/1wp1t9x/show-me-your-vibe-coded-project-here/>) |
 | MyBeatFi Sync Licensing | Reddit r/vibecoding | [https://mybeatfi.io/](<https://mybeatfi.io/>) | [source](<https://www.reddit.com/r/vibecoding/comments/1n8l387/anyone_here_vibecoded_an_appwebsite_show_it_off/>) |
 | Package and publish VueJs components and re-use them anywhere | DEV Community | Not identified | [source](<https://dev.to/nidhalkratos/package-and-publish-vuejs-components-and-re-use-them-anywhere-39d4>) |

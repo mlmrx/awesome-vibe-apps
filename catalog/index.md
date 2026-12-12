@@ -1,12 +1,12 @@
 # Catalog index
 
-Generated 2026-10-23. This index is derived from [`data/catalog.jsonl`](../data/catalog.jsonl).
+Generated 2026-12-12. This index is derived from [`data/catalog.jsonl`](../data/catalog.jsonl).
 
 - **18,892** unique GitHub repository candidates, deduplicated by stable repository ID.
 - **6,814** have app or website signals by metadata rules (not individually confirmed).
 - **30** manually reviewed examples with first-party build evidence.
 - Curated project URL checks: HTTP 200: 29, HTTP 404: 1; these are route checks, not runtime tests.
-- **1,610** unreviewed external discovery leads (web/X; source counts in [`data/catalog-summary.json`](../data/catalog-summary.json)).
+- **1,611** unreviewed external discovery leads (web/X; source counts in [`data/catalog-summary.json`](../data/catalog-summary.json)).
 - GitHub candidates have not had their app, AI authorship, reachability, or runtime independently verified.
 
 - **6,318 raw DEV/Hacker News metadata records** are stored separately from project leads.

@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-10-23T04:02:14Z",
+  "generated_at": "2026-12-12T20:08:01Z",
   "github_repository_candidates": 18892,
   "first_party_reviewed_examples": 30,
   "curated_project_url_http_statuses": {
     "HTTP 200": 29,
     "HTTP 404": 1
   },
-  "external_unreviewed_leads": 1610,
+  "external_unreviewed_leads": 1611,
   "external_leads_by_source": {
     "DEV Community": 243,
     "Hacker News": 1334,
     "Reddit r/vibecoding": 32,
+    "VibeLabs": 1,
     "X profile bio": 1
   },
   "public_web_source_records": {
